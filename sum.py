@@ -32,16 +32,30 @@
 #40–59 → Grade D
 #Below 40 → Fail
 
-marks = 87
-if marks>=90:
-    print("grade A")
+# marks = 87
+# if marks>=90:
+#     print("grade A")
 
-elif marks>=80:
-    print("B grade")
+# elif marks>=80:
+#     print("B grade")
 
-elif marks>=70:
-    print("c grade")
+# elif marks>=70:
+#     print("c grade")
 
 
+# else:
+#     print("fail")
+
+
+#Take three numbers and find the largest number.
+
+a = 56
+b = 97
+c = 67
+
+if a >= b and a >= c:
+    print("largest = a")
+elif b >= a and b >= c:
+    print("largest = b")
 else:
-    print("fail")
+    print("largest = c")
