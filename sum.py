@@ -49,13 +49,25 @@
 
 #Take three numbers and find the largest number.
 
+# a = 56
+# b = 97
+# c = 67
+
+# if a >= b and a >= c:
+#     print("largest = a")
+# elif b >= a and b >= c:
+#     print("largest = b")
+# else:
+#     print("largest = c")
+
+#Take three numbers and find the smallest number.
 a = 56
 b = 97
 c = 67
 
 if a >= b and a >= c:
-    print("largest = a")
+    print("smallest = a")
 elif b >= a and b >= c:
-    print("largest = b")
+    print(" smallest= b")
 else:
-    print("largest = c")
+    print("smallest = c")
