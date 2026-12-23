@@ -123,9 +123,9 @@ age = 67
 
 
 
-# Take username and password and check whether the login credentials are correct.
-username = "sanskruti"
-password = 12345
+# # Take username and password and check whether the login credentials are correct.
+# username = "sanskruti"
+# password = 12345
 
 
 
@@ -137,11 +137,11 @@ password = 12345
 
 
 
-# #Take marks and attendance. Check whether a student is eligible for the exam if:
-# marks = 89
-# attendance = 78
+#Take marks and attendance. Check whether a student is eligible for the exam if:
+marks = 89
+attendance = 78
 
-# if marks >= 40 and attendance >= 75:
-#     print("Student is eligible for the exam")
-# else:
-#     print("Student is not eligible for the exam")
+if marks >= 40 and attendance >= 75:
+    print("Student is eligible for the exam")
+else:
+    print("Student is not eligible for the exam")
