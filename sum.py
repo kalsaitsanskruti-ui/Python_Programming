@@ -92,24 +92,24 @@ age = 67
 #     print("senior citizen")
 
 
-#Take a year and check whether it is a leap year or not.
-year = 2022
+# #Take a year and check whether it is a leap year or not.
+# year = 2022
 
-if (year % 400 == 0) or (year % 4 == 0 and year % 100 != 0):
-    print("Leap Year")
-else:
-    print("Not a Leap Year")
-
-
-
-
-# #ake a character and check whether it is a vowel or consonant.
-# ch = "sandhya"
-
-# if ch.lower() in ['a', 'e', 'i', 'o', 'u']:
-#     print("Vowel")
+# if (year % 400 == 0) or (year % 4 == 0 and year % 100 != 0):
+#     print("Leap Year")
 # else:
-#     print("Consonant")
+#     print("Not a Leap Year")
+
+
+
+
+#ake a character and check whether it is a vowel or consonant.
+ch = "sandhya"
+
+if ch.lower() in ['a', 'e', 'i', 'o', 'u']:
+    print("Vowel")
+else:
+    print("Consonant")
 
 
 
