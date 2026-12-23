@@ -60,14 +60,88 @@
 # else:
 #     print("largest = c")
 
-#Take three numbers and find the smallest number.
-a = 56
-b = 97
-c = 67
+# #Take three numbers and find the smallest number.
+# a = 56
+# b = 97
+# c = 67
 
-if a >= b and a >= c:
-    print("smallest = a")
-elif b >= a and b >= c:
-    print(" smallest= b")
+# if a >= b and a >= c:
+#     print("smallest = a")
+# elif b >= a and b >= c:
+#     print(" smallest= b")
+# else:
+#     print("smallest = c")
+
+
+#Take a person's age and check:
+
+#Below 13 → Child
+#13–19 → Teenager
+#20–59 → Adult
+#60+ → Senior Citizen
+
+age = 67
+
+# if age<=13:
+#     print("childern")
+# elif age<=19:
+#     print("teenager")
+# elif age<=59:
+#     print("adult")
+# else:
+#     print("senior citizen")
+
+
+#Take a year and check whether it is a leap year or not.
+year = 2022
+
+if (year % 400 == 0) or (year % 4 == 0 and year % 100 != 0):
+    print("Leap Year")
 else:
-    print("smallest = c")
+    print("Not a Leap Year")
+
+
+
+
+# #ake a character and check whether it is a vowel or consonant.
+# ch = "sandhya"
+
+# if ch.lower() in ['a', 'e', 'i', 'o', 'u']:
+#     print("Vowel")
+# else:
+#     print("Consonant")
+
+
+
+# #Take a number and check whether it is divisible by both 3 and 5.
+# num = 6
+
+# if num % 3 == 0 and num % 5 == 0:
+#     print("The number is divisible ")
+# else:
+#     print("The number is not divisible ")
+
+
+
+# # Take username and password and check whether the login credentials are correct.
+# username = "sanskruti"
+# password = 12345
+
+
+
+# if username == "sanskruti"and password == 12345:
+#     print("Login successful")
+# else:
+#     print("Invalid username or password")
+
+
+
+
+# #Take marks and attendance. Check whether a student is eligible for the exam if:
+# marks = 89
+# attendance = 78
+
+# if marks >= 40 and attendance >= 75:
+#     print("Student is eligible for the exam")
+# else:
+#     print("Student is not eligible for the exam")
