@@ -113,19 +113,19 @@ age = 67
 
 
 
-#Take a number and check whether it is divisible by both 3 and 5.
-num = 6
+# #Take a number and check whether it is divisible by both 3 and 5.
+# num = 6
 
-if num % 3 == 0 and num % 5 == 0:
-    print("The number is divisible ")
-else:
-    print("The number is not divisible ")
+# if num % 3 == 0 and num % 5 == 0:
+#     print("The number is divisible ")
+# else:
+#     print("The number is not divisible ")
 
 
 
-# # Take username and password and check whether the login credentials are correct.
-# username = "sanskruti"
-# password = 12345
+# Take username and password and check whether the login credentials are correct.
+username = "sanskruti"
+password = 12345
 
 
 
