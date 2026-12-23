@@ -103,23 +103,23 @@ age = 67
 
 
 
-#ake a character and check whether it is a vowel or consonant.
-ch = "sandhya"
+# #ake a character and check whether it is a vowel or consonant.
+# ch = "sandhya"
 
-if ch.lower() in ['a', 'e', 'i', 'o', 'u']:
-    print("Vowel")
-else:
-    print("Consonant")
-
-
-
-# #Take a number and check whether it is divisible by both 3 and 5.
-# num = 6
-
-# if num % 3 == 0 and num % 5 == 0:
-#     print("The number is divisible ")
+# if ch.lower() in ['a', 'e', 'i', 'o', 'u']:
+#     print("Vowel")
 # else:
-#     print("The number is not divisible ")
+#     print("Consonant")
+
+
+
+#Take a number and check whether it is divisible by both 3 and 5.
+num = 6
+
+if num % 3 == 0 and num % 5 == 0:
+    print("The number is divisible ")
+else:
+    print("The number is not divisible ")
 
 
 
