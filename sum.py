@@ -218,16 +218,26 @@ age = 67
 #101–200 → ₹7/unit
 #Above 200 → ₹10/unit
 
-units = 567
+# units = 567
 
-if units <= 100:
-    bill = units * 5
-    print("Electricity Bill: ₹", bill)
+# if units <= 100:
+#     bill = units * 5
+#     print("Electricity Bill: ₹", bill)
 
-elif units <= 200:
-    bill = units * 7
-    print("Electricity Bill: ₹", bill)
+# elif units <= 200:
+#     bill = units * 7
+#     print("Electricity Bill: ₹", bill)
 
+# else:
+#     bill = units * 10
+#     print("Electricity Bill: ₹", bill)
+
+#Take three sides and check whether a triangle is valid or not.
+a = 36
+b = 34
+c = 67
+
+if a + b > c and a + c > b and b + c > a:
+    print("Valid Triangle")
 else:
-    bill = units * 10
-    print("Electricity Bill: ₹", bill)
+    print("Not a Valid Triangle")
