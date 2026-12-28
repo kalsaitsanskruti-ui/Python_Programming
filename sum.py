@@ -147,11 +147,30 @@ age = 67
 #     print("Student is not eligible for the exam")
 
 
-#Take marks and attendance. Check whether a student is eligible for the exam if:
-marks = 89
-attendance = 78
+# #Take marks and attendance. Check whether a student is eligible for the exam if:
+# marks = 89
+# attendance = 78
 
-if marks >= 40 and attendance >= 75:
-    print("Student is eligible for the exam")
+# if marks >= 40 and attendance >= 75:
+#     print("Student is eligible for the exam")
+# else:
+#     print("Student is not eligible for the exam")
+
+
+
+#Create a Simple Calculator.Take two numbers and an operator (+, -, *, /) and perform the operation using if-elif-else.
+
+a = 10
+b = 5
+op = input("Enter operator (+, -, *, /): ")
+
+if op == "+":
+    print(a + b)
+elif op == "-":
+    print(a - b)
+elif op == "*":
+    print(a * b)
+elif op == "/":
+    print(a / b)
 else:
-    print("Student is not eligible for the exam")
+    print("Invalid operator")
