@@ -182,15 +182,32 @@ age = 67
 #Below 5 → Free
 #5–12 → Child Ticket
 #13–59 → Regular Ticket
-#60+ → Senior Citizen Ticket
+# #60+ → Senior Citizen Ticket
 
-age = 45
+# age = 45
 
-if age < 5:
-    print("Free")
-elif age <= 12:
-    print("Child Ticket")
-elif age <= 59:
-    print("Regular Ticket")
+# if age < 5:
+#     print("Free")
+# elif age <= 12:
+#     print("Child Ticket")
+# elif age <= 59:
+#     print("Regular Ticket")
+# else:
+#     print("Senior Citizen Ticket")
+
+#: Create a Shopping Discount System:
+
+#Purchase ≥ ₹5000 → 20% discount
+#Purchase ≥ ₹3000 → 15% discount
+#Purchase ≥ ₹1000 → 10% discount
+#Below ₹1000 → No discount
+
+purchase = 56789
+if purchase >= 5000:
+    print("20% discount")
+elif purchase >= 3000:
+    print("15% discount")
+elif purchase >= 1000:
+    print("10% discount")
 else:
-    print("Senior Citizen Ticket")
+    print("No discount")
