@@ -160,17 +160,37 @@ age = 67
 
 #Create a Simple Calculator.Take two numbers and an operator (+, -, *, /) and perform the operation using if-elif-else.
 
-a = 10
-b = 5
-op = input("Enter operator (+, -, *, /): ")
+# a = 10
+# b = 5
+# op = input("Enter operator (+, -, *, /): ")
 
-if op == "+":
-    print(a + b)
-elif op == "-":
-    print(a - b)
-elif op == "*":
-    print(a * b)
-elif op == "/":
-    print(a / b)
+# if op == "+":
+#     print(a + b)
+# elif op == "-":
+#     print(a - b)
+# elif op == "*":
+#     print(a * b)
+# elif op == "/":
+#     print(a / b)
+# else:
+#     print("Invalid operator")
+
+
+
+#Create a Movie Ticket System.
+#Take age and calculate ticket category:
+#Below 5 → Free
+#5–12 → Child Ticket
+#13–59 → Regular Ticket
+#60+ → Senior Citizen Ticket
+
+age = 45
+
+if age < 5:
+    print("Free")
+elif age <= 12:
+    print("Child Ticket")
+elif age <= 59:
+    print("Regular Ticket")
 else:
-    print("Invalid operator")
+    print("Senior Citizen Ticket")
