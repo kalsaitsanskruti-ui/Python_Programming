@@ -233,11 +233,28 @@ age = 67
 #     print("Electricity Bill: ₹", bill)
 
 #Take three sides and check whether a triangle is valid or not.
-a = 36
-b = 34
-c = 67
+# a = 36
+# b = 34
+# c = 67
 
-if a + b > c and a + c > b and b + c > a:
-    print("Valid Triangle")
+# if a + b > c and a + c > b and b + c > a:
+#     print("Valid Triangle")
+# else:
+#     print("Not a Valid Triangle")
+
+
+
+#Equilateral
+#Isosceles
+#Scalene
+
+a = 78
+b = 34
+c = 56
+
+if a == b and b == c:
+    print("Equilateral Triangle")
+elif a == b or b == c or a == c:
+    print("Isosceles Triangle")
 else:
-    print("Not a Valid Triangle")
+    print("Scalene Triangle")
