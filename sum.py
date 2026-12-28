@@ -202,12 +202,32 @@ age = 67
 #Purchase ≥ ₹1000 → 10% discount
 #Below ₹1000 → No discount
 
-purchase = 56789
-if purchase >= 5000:
-    print("20% discount")
-elif purchase >= 3000:
-    print("15% discount")
-elif purchase >= 1000:
-    print("10% discount")
+# purchase = 56789
+# if purchase >= 5000:
+#     print("20% discount")
+# elif purchase >= 3000:
+#     print("15% discount")
+# elif purchase >= 1000:
+#     print("10% discount")
+# else:
+#     print("No discount")
+
+#Create an Electricity Bill Calculator based on units consumed:
+
+#Up to 100 units → ₹5/unit
+#101–200 → ₹7/unit
+#Above 200 → ₹10/unit
+
+units = 567
+
+if units <= 100:
+    bill = units * 5
+    print("Electricity Bill: ₹", bill)
+
+elif units <= 200:
+    bill = units * 7
+    print("Electricity Bill: ₹", bill)
+
 else:
-    print("No discount")
+    bill = units * 10
+    print("Electricity Bill: ₹", bill)
