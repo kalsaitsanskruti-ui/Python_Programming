@@ -284,24 +284,40 @@ age = 67
 #     print("30% Tax")
 
 
-#Create a Student Result System using marks of 5 subjects. Calculate total, percentage, and grade using conditional statements.
-m1 = 67
-m2 = 90
-m3 = 98
-m4 = 78
-m5 = 90
+# #Create a Student Result System using marks of 5 subjects. Calculate total, percentage, and grade using conditional statements.
+# m1 = 67
+# m2 = 90
+# m3 = 98
+# m4 = 78
+# m5 = 90
 
-total = m1 + m2 + m3 + m4 + m5
-percentage = total / 5
+# total = m1 + m2 + m3 + m4 + m5
+# percentage = total / 5
 
-print("Total:", total)
-print("Percentage:", percentage, "%")
+# print("Total:", total)
+# print("Percentage:", percentage, "%")
 
-if percentage >= 90:
-    print("Grade A")
-elif percentage >= 75:
-    print("Grade B")
-elif percentage >= 50:
-    print("Grade C")
+# if percentage >= 90:
+#     print("Grade A")
+# elif percentage >= 75:
+#     print("Grade B")
+# elif percentage >= 50:
+#     print("Grade C")
+# else:
+#     print("Grade D")
+
+balance = 1000
+withdraw = 1000
+
+minimum_balance = 1000
+
+if withdraw <= 0:
+    print("Invalid withdrawal amount")
+elif withdraw > balance:
+    print("Insufficient balance")
+elif balance - withdraw < minimum_balance:
+    print("Minimum balance condition not satisfied")
 else:
-    print("Grade D")
+    balance = balance - withdraw
+    print("Withdrawal successful")
+    print("Remaining balance:", balance)
