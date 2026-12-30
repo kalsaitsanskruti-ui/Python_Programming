@@ -385,8 +385,16 @@ age = 67
 
 
 
-# Q3 - find the area of rectangle using lenght and width.
-len = int(input("enter area of len"))
-width =int(input("enter area of width"))
-print(len*width)
+# # Q3 - find the area of rectangle using lenght and width.
+# len = int(input("enter area of len"))
+# width =int(input("enter area of width"))
+# print(len*width)
+# print("____________________")
+
+
+
+# Q4 - find the area of circle using radius
+pie = float(input("enter area of circle "))
+r =  float(input("enter area of radius"))
+print (pie*r*r)
 print("____________________")
