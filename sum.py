@@ -409,17 +409,10 @@ age = 67
 # print("____________________")
 
 
-# # Q6 - convert celsius to fahrenheit
-# celsius = float(input("enter tempreture in celsius"))
-# fahrenheit = (celsius * 9/5)+ 32
-# print ("fahrenheit=",fahrenheit)
-# print("____________________")
+# Q6 - convert celsius to fahrenheit
+celsius = float(input("enter tempreture in celsius"))
+fahrenheit = (celsius * 9/5)+ 32
+print ("fahrenheit=",fahrenheit)
+print("____________________")
 
 
-# Q7 - swap two numbers entered by the user
-a = int(input("enter 1st num"))
-b = int(input("enter 2nd num"))
-a , b = b , a
-print( a)
-print( b)
-print("_________")
