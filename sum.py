@@ -393,8 +393,33 @@ age = 67
 
 
 
-# Q4 - find the area of circle using radius
-pie = float(input("enter area of circle "))
-r =  float(input("enter area of radius"))
-print (pie*r*r)
-print("____________________")
+# # Q4 - find the area of circle using radius
+# pie = float(input("enter area of circle "))
+# r =  float(input("enter area of radius"))
+# print (pie*r*r)
+# print("____________________")
+
+
+# #  Q5 - find the area and perameter of a square
+# side = float(input("enter the side of square"))
+# area = side * side 
+# parameter = 4*side
+# print(area)
+# print(parameter)
+# print("____________________")
+
+
+# # Q6 - convert celsius to fahrenheit
+# celsius = float(input("enter tempreture in celsius"))
+# fahrenheit = (celsius * 9/5)+ 32
+# print ("fahrenheit=",fahrenheit)
+# print("____________________")
+
+
+# Q7 - swap two numbers entered by the user
+a = int(input("enter 1st num"))
+b = int(input("enter 2nd num"))
+a , b = b , a
+print( a)
+print( b)
+print("_________")
