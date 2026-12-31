@@ -437,32 +437,32 @@ age = 67
 
 
 
-# Q10 - convet senconds into hours,min,and seconds
-total_seconds = int(input("Enter seconds: "))
-hours = total_seconds /3600
-remaining_seconds = total_seconds % 3600
-minutes = remaining_seconds / 60
-seconds = remaining_seconds % 60
-print("Hours:", hours)
-print("Minutes:", minutes)
-print("Seconds:", seconds)
-print("_______________")
+# # Q10 - convet senconds into hours,min,and seconds
+# total_seconds = int(input("Enter seconds: "))
+# hours = total_seconds /3600
+# remaining_seconds = total_seconds % 3600
+# minutes = remaining_seconds / 60
+# seconds = remaining_seconds % 60
+# print("Hours:", hours)
+# print("Minutes:", minutes)
+# print("Seconds:", seconds)
+# print("_______________")
 
 
-# # Q11 - take 5 subject marks and calculate total and percentage
-# print("calculate per =")
-# num1 = int(input("enter marathi marks"))
-# num2 = int(input("enter hindi marks"))
-# num3 = int(input("enter english marks"))
-# num4 = int(input("enter math marks"))
-# num5 = int(input("enter science marks"))
-# obtmarks = (num1+num2+num3+num4+num5)
-# totalmarks = 500
-# percentage = (obtmarks/totalmarks)*100
-# print ("enter obtmarks =",obtmarks)
-# print ("enter totalmarks =",totalmarks)
-# print( "total percentage=",percentage)
-# print("______________")
+# Q11 - take 5 subject marks and calculate total and percentage
+print("calculate per =")
+num1 = int(input("enter marathi marks"))
+num2 = int(input("enter hindi marks"))
+num3 = int(input("enter english marks"))
+num4 = int(input("enter math marks"))
+num5 = int(input("enter science marks"))
+obtmarks = (num1+num2+num3+num4+num5)
+totalmarks = 500
+percentage = (obtmarks/totalmarks)*100
+print ("enter obtmarks =",obtmarks)
+print ("enter totalmarks =",totalmarks)
+print( "total percentage=",percentage)
+print("______________")
 
 
 # # Q12 - create an employee salary calculate (baisc ,HRA, DA ,gross salary)
