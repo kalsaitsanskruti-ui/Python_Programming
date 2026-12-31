@@ -417,23 +417,23 @@ age = 67
 
 
 
-# Q8 - calculate simple interset
-principal = float(input("Enter Principal Amount"))
-rate = float(input("Enter Rate of Interest"))
-time = float(input("Enter Time in years "))
-si = (principal*rate*time) / 100
-print(si)
-print("____________________")
+# # Q8 - calculate simple interset
+# principal = float(input("Enter Principal Amount"))
+# rate = float(input("Enter Rate of Interest"))
+# time = float(input("Enter Time in years "))
+# si = (principal*rate*time) / 100
+# print(si)
+# print("____________________")
 
 
 
-# # Q9 - find the avrage of 3 numbers
-# num1 = int(input("enter your num1"))
-# num2 = int(input("enter your num2"))
-# num3 = int(input("enter your num3"))
-# avg = (num1+num2+num3)/3
-# print("total avrage =",avg)
-# print("_______________")
+# Q9 - find the avrage of 3 numbers
+num1 = int(input("enter your num1"))
+num2 = int(input("enter your num2"))
+num3 = int(input("enter your num3"))
+avg = (num1+num2+num3)/3
+print("total avrage =",avg)
+print("_______________")
 
 
 
