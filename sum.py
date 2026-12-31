@@ -409,10 +409,70 @@ age = 67
 # print("____________________")
 
 
-# Q6 - convert celsius to fahrenheit
-celsius = float(input("enter tempreture in celsius"))
-fahrenheit = (celsius * 9/5)+ 32
-print ("fahrenheit=",fahrenheit)
+# # Q6 - convert celsius to fahrenheit
+# celsius = float(input("enter tempreture in celsius"))
+# fahrenheit = (celsius * 9/5)+ 32
+# print ("fahrenheit=",fahrenheit)
+# print("____________________")
+
+
+
+# Q8 - calculate simple interset
+principal = float(input("Enter Principal Amount"))
+rate = float(input("Enter Rate of Interest"))
+time = float(input("Enter Time in years "))
+si = (principal*rate*time) / 100
+print(si)
 print("____________________")
 
+
+
+# # Q9 - find the avrage of 3 numbers
+# num1 = int(input("enter your num1"))
+# num2 = int(input("enter your num2"))
+# num3 = int(input("enter your num3"))
+# avg = (num1+num2+num3)/3
+# print("total avrage =",avg)
+# print("_______________")
+
+
+
+# # Q10 - convet senconds into hours,min,and seconds
+# total_seconds = int(input("Enter seconds: "))
+# hours = total_seconds /3600
+# remaining_seconds = total_seconds % 3600
+# minutes = remaining_seconds / 60
+# seconds = remaining_seconds % 60
+# print("Hours:", hours)
+# print("Minutes:", minutes)
+# print("Seconds:", seconds)
+# print("_______________")
+
+
+# # Q11 - take 5 subject marks and calculate total and percentage
+# print("calculate per =")
+# num1 = int(input("enter marathi marks"))
+# num2 = int(input("enter hindi marks"))
+# num3 = int(input("enter english marks"))
+# num4 = int(input("enter math marks"))
+# num5 = int(input("enter science marks"))
+# obtmarks = (num1+num2+num3+num4+num5)
+# totalmarks = 500
+# percentage = (obtmarks/totalmarks)*100
+# print ("enter obtmarks =",obtmarks)
+# print ("enter totalmarks =",totalmarks)
+# print( "total percentage=",percentage)
+# print("______________")
+
+
+# # Q12 - create an employee salary calculate (baisc ,HRA, DA ,gross salary)
+# basic_s = float(input("Enter basic salary"))
+# hra = basic_s * 20/100
+# da = basic_s * 10/100
+# gross_s = basic_s + hra+ da
+# print (" basic salary :",basic_s)
+# print ("HRA :",hra)
+# print ("DA :",da)
+# print ("gross salary :",gross_s)
+# print("______________")
 
