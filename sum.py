@@ -427,26 +427,26 @@ age = 67
 
 
 
-# Q9 - find the avrage of 3 numbers
-num1 = int(input("enter your num1"))
-num2 = int(input("enter your num2"))
-num3 = int(input("enter your num3"))
-avg = (num1+num2+num3)/3
-print("total avrage =",avg)
-print("_______________")
-
-
-
-# # Q10 - convet senconds into hours,min,and seconds
-# total_seconds = int(input("Enter seconds: "))
-# hours = total_seconds /3600
-# remaining_seconds = total_seconds % 3600
-# minutes = remaining_seconds / 60
-# seconds = remaining_seconds % 60
-# print("Hours:", hours)
-# print("Minutes:", minutes)
-# print("Seconds:", seconds)
+# # Q9 - find the avrage of 3 numbers
+# num1 = int(input("enter your num1"))
+# num2 = int(input("enter your num2"))
+# num3 = int(input("enter your num3"))
+# avg = (num1+num2+num3)/3
+# print("total avrage =",avg)
 # print("_______________")
+
+
+
+# Q10 - convet senconds into hours,min,and seconds
+total_seconds = int(input("Enter seconds: "))
+hours = total_seconds /3600
+remaining_seconds = total_seconds % 3600
+minutes = remaining_seconds / 60
+seconds = remaining_seconds % 60
+print("Hours:", hours)
+print("Minutes:", minutes)
+print("Seconds:", seconds)
+print("_______________")
 
 
 # # Q11 - take 5 subject marks and calculate total and percentage
