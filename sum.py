@@ -495,18 +495,18 @@ age = 67
 # print("age =",age,"year")
 
 
-# create a BMI calculator program in python
-weight = float(input("Enter your weight"))
-height = float(input("Enter your height"))
-BMI = weight /(height**2)
-print("BMI=",BMI)
+# # create a BMI calculator program in python
+# weight = float(input("Enter your weight"))
+# height = float(input("Enter your height"))
+# BMI = weight /(height**2)
+# print("BMI=",BMI)
 
 
-# #create an electrical bill calculator
-# unit = float(input("Enter your unit number"))
-# rate = float(input("Enter your per unit rate"))
-# bill = unit*rate
-# print("electrical Bill=",bill)
+#create an electrical bill calculator
+unit = float(input("Enter your unit number"))
+rate = float(input("Enter your per unit rate"))
+bill = unit*rate
+print("electrical Bill=",bill)
 
 # # Movie Ticket Price Calculator
 # age = int(input("Enter your age "))
