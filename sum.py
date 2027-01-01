@@ -465,14 +465,80 @@ age = 67
 # print("______________")
 
 
-# Q12 - create an employee salary calculate (baisc ,HRA, DA ,gross salary)
-basic_s = float(input("Enter basic salary"))
-hra = basic_s * 20/100
-da = basic_s * 10/100
-gross_s = basic_s + hra+ da
-print (" basic salary :",basic_s)
-print ("HRA :",hra)
-print ("DA :",da)
-print ("gross salary :",gross_s)
-print("______________")
+# # Q12 - create an employee salary calculate (baisc ,HRA, DA ,gross salary)
+# basic_s = float(input("Enter basic salary"))
+# hra = basic_s * 20/100
+# da = basic_s * 10/100
+# gross_s = basic_s + hra+ da
+# print (" basic salary :",basic_s)
+# print ("HRA :",hra)
+# print ("DA :",da)
+# print ("gross salary :",gross_s)
+# print("______________")
 
+
+# Q13 - create a shopping bill (product name, prize ,quantity) 
+product_n = input("Enter product name")
+prize = float(input("enter product prize"))
+quantity = int(input("enter product quantity"))
+total = prize * quantity
+print ("enter product name =",product_n)
+print ("enter product prize =",prize)
+print ("enter product quantity =",quantity)
+print ("total =",total)
+
+
+# #Create an Age Calculator using Birth Year.
+# current_years = 2026
+# birth_years = int (input("Enter your birth year"))
+# age = current_years - birth_years
+# print("age =",age,"year")
+
+
+# # create a BMI calculator program in python
+# weight = float(input("Enter your weight"))
+# height = float(input("Enter your height"))
+# BMI = weight /(height**2)
+# print("BMI=",BMI)
+
+
+# #create an electrical bill calculator
+# unit = float(input("Enter your unit number"))
+# rate = float(input("Enter your per unit rate"))
+# bill = unit*rate
+# print("electrical Bill=",bill)
+
+# # Movie Ticket Price Calculator
+# age = int(input("Enter your age "))
+# if age < 12:
+#     print("Ticket Price = ₹100")
+# elif age < 60:
+#     print("Ticket Price = ₹200")
+# else:
+#     print("Ticket Price = ₹150")
+
+
+# # Calculate Percentage & Grade
+# sub1 = float(input("Enter marks for Subject 1: "))
+# sub2 = float(input("Enter marks for Subject 2: "))
+# sub3 = float(input("Enter marks for Subject 3: "))
+# sub4 = float(input("Enter marks for Subject 4: "))
+# sub5 = float(input("Enter marks for Subject 5: "))
+# total = sub1 + sub2 + sub3 + sub4 + sub5
+# percentage = total / 5
+
+# if percentage >= 90:
+#     grade = "A+"
+# elif percentage >= 80:
+#     grade = "A"
+# elif percentage >= 70:
+#     grade = "B"
+# elif percentage >= 60:
+#     grade = "C"
+# elif percentage >= 50:
+#     grade = "D"
+# else:
+#     grade = "F"
+# print("Total Marks:", total)
+# print("Percentage:", percentage, "%")
+# print("Grade:", grade)
