@@ -502,20 +502,20 @@ age = 67
 # print("BMI=",BMI)
 
 
-#create an electrical bill calculator
-unit = float(input("Enter your unit number"))
-rate = float(input("Enter your per unit rate"))
-bill = unit*rate
-print("electrical Bill=",bill)
+# #create an electrical bill calculator
+# unit = float(input("Enter your unit number"))
+# rate = float(input("Enter your per unit rate"))
+# bill = unit*rate
+# print("electrical Bill=",bill)
 
-# # Movie Ticket Price Calculator
-# age = int(input("Enter your age "))
-# if age < 12:
-#     print("Ticket Price = ₹100")
-# elif age < 60:
-#     print("Ticket Price = ₹200")
-# else:
-#     print("Ticket Price = ₹150")
+# Movie Ticket Price Calculator
+age = int(input("Enter your age "))
+if age < 12:
+    print("Ticket Price = ₹100")
+elif age < 60:
+    print("Ticket Price = ₹200")
+else:
+    print("Ticket Price = ₹150")
 
 
 # # Calculate Percentage & Grade
