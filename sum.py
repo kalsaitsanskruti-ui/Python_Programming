@@ -519,26 +519,101 @@ age = 67
 
 
 # # Calculate Percentage & Grade
-sub1 = float(input("Enter marks for Subject 1: "))
-sub2 = float(input("Enter marks for Subject 2: "))
-sub3 = float(input("Enter marks for Subject 3: "))
-sub4 = float(input("Enter marks for Subject 4: "))
-sub5 = float(input("Enter marks for Subject 5: "))
-total = sub1 + sub2 + sub3 + sub4 + sub5
-percentage = total / 5
+# sub1 = float(input("Enter marks for Subject 1: "))
+# sub2 = float(input("Enter marks for Subject 2: "))
+# sub3 = float(input("Enter marks for Subject 3: "))
+# sub4 = float(input("Enter marks for Subject 4: "))
+# sub5 = float(input("Enter marks for Subject 5: "))
+# total = sub1 + sub2 + sub3 + sub4 + sub5
+# percentage = total / 5
 
-if percentage >= 90:
-    grade = "A+"
-elif percentage >= 80:
-    grade = "A"
-elif percentage >= 70:
-    grade = "B"
-elif percentage >= 60:
-    grade = "C"
-elif percentage >= 50:
-    grade = "D"
-else:
-    grade = "F"
-print("Total Marks:", total)
-print("Percentage:", percentage, "%")
-print("Grade:", grade)
+# if percentage >= 90:
+#     grade = "A+"
+# elif percentage >= 80:
+#     grade = "A"
+# elif percentage >= 70:
+#     grade = "B"
+# elif percentage >= 60:
+#     grade = "C"
+# elif percentage >= 50:
+#     grade = "D"
+# else:
+#     grade = "F"
+# print("Total Marks:", total)
+# print("Percentage:", percentage, "%")
+# print("Grade:", grade)
+
+
+
+# INR to USD Currency Converter
+exchange_rate = 87.0
+
+inr = float(input("Enter amount in INR: "))
+usd = inr / exchange_rate
+
+print("INR:", inr)
+print("USD:", round(usd, 2))
+
+
+
+# #create a login system (username &password )
+# username = input("Enter Username: ")
+# password = input("Enter Password: ")
+
+# print(username )
+# print(password)
+
+
+
+
+# # Simple EMI Calculator
+# P = float(input("Enter Loan Amount: "))
+# R = float(input("Enter Annual Interest Rate (%): "))
+# T = int(input("Enter Loan Tenure (Years): "))
+
+# r = R / (12 * 100)     
+# n = T * 12             
+# EMI = (P * r * (1 + r) ** n) / ((1 + r) ** n - 1)
+# print("Monthly EMI =", EMI)
+
+
+
+# #create a student addmision
+# name = input("Enter Student Name: ")
+# age = input("Enter Age: ")
+# gender = input("Enter Gender: ")
+# course = input("Enter Course: ")
+# mobile = input("Enter Mobile Number: ")
+# print("Name:", name)
+# print("Age:", age)
+# print("Gender:", gender)
+# print("Course:", course)
+# print("Mobile:", mobile)
+
+# print("Admission Form Submitted Successfully")
+
+
+# # Restaurant Billing System
+# item1 = input("Enter Item 1: ")
+# price1 = float(input("Enter Price 1: "))
+
+# item2 = input("Enter Item 2: ")
+# price2 = float(input("Enter Price 2: "))
+
+
+# total = price1 + price2 
+# gst = total * 0.05     
+# bill = total + gst
+# print(item1, ":", price1)
+# print(item2, ":", price2)
+# print("Total Amount :", total)
+# print("GST (5%)     :", gst)
+# print("Final Bill   :", bill)
+
+# #create an emplployee salary slip generator
+# name = input("Enter Employee Name: ")
+# salary = int(input("Enter Salary: "))
+# print("Name:", name)
+# print("Salary:", salary)
+
+# print("Slip Generated Successfully")
