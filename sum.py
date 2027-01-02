@@ -546,22 +546,22 @@ age = 67
 
 
 # INR to USD Currency Converter
-exchange_rate = 87.0
+# exchange_rate = 87.0
 
-inr = float(input("Enter amount in INR: "))
-usd = inr / exchange_rate
+# inr = float(input("Enter amount in INR: "))
+# usd = inr / exchange_rate
 
-print("INR:", inr)
-print("USD:", round(usd, 2))
+# print("INR:", inr)
+# print("USD:", round(usd, 2))
 
 
 
-# #create a login system (username &password )
-# username = input("Enter Username: ")
-# password = input("Enter Password: ")
+#create a login system (username &password )
+username = input("Enter Username: ")
+password = input("Enter Password: ")
 
-# print(username )
-# print(password)
+print(username )
+print(password)
 
 
 
