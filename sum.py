@@ -566,31 +566,31 @@ age = 67
 
 
 
-# Simple EMI Calculator
-P = float(input("Enter Loan Amount: "))
-R = float(input("Enter Annual Interest Rate (%): "))
-T = int(input("Enter Loan Tenure (Years): "))
+# # Simple EMI Calculator
+# P = float(input("Enter Loan Amount: "))
+# R = float(input("Enter Annual Interest Rate (%): "))
+# T = int(input("Enter Loan Tenure (Years): "))
 
-r = R / (12 * 100)     
-n = T * 12             
-EMI = (P * r * (1 + r) ** n) / ((1 + r) ** n - 1)
-print("Monthly EMI =", EMI)
+# r = R / (12 * 100)     
+# n = T * 12             
+# EMI = (P * r * (1 + r) ** n) / ((1 + r) ** n - 1)
+# print("Monthly EMI =", EMI)
 
 
 
-# #create a student addmision
-# name = input("Enter Student Name: ")
-# age = input("Enter Age: ")
-# gender = input("Enter Gender: ")
-# course = input("Enter Course: ")
-# mobile = input("Enter Mobile Number: ")
-# print("Name:", name)
-# print("Age:", age)
-# print("Gender:", gender)
-# print("Course:", course)
-# print("Mobile:", mobile)
+#create a student addmision
+name = input("Enter Student Name: ")
+age = input("Enter Age: ")
+gender = input("Enter Gender: ")
+course = input("Enter Course: ")
+mobile = input("Enter Mobile Number: ")
+print("Name:", name)
+print("Age:", age)
+print("Gender:", gender)
+print("Course:", course)
+print("Mobile:", mobile)
 
-# print("Admission Form Submitted Successfully")
+print("Admission Form Submitted Successfully")
 
 
 # # Restaurant Billing System
